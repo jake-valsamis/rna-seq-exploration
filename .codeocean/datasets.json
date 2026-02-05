@@ -1,0 +1,9 @@
+{
+	"version": 1,
+	"attached_datasets": [
+		{
+			"id": "35bc6d94-3610-405e-8ab3-2982aa7acd8c",
+			"mount": "rna-seq-out"
+		}
+	]
+}
